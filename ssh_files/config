@@ -1,6 +1,9 @@
 # ssh config — hosts by MagicDNS name, resolved by Tailscale.
 # Place: ~/.ssh/config (symlinked from dot_files)
 
+# Private hosts live in ~/.ssh/config.local, not tracked.
+Include config.local
+
 Host filcloud
     HostName filcloud.fennec-gila.ts.net
     User filcloud
