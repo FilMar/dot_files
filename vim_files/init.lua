@@ -40,6 +40,7 @@ vim.opt.list = true
 vim.opt.listchars = "tab:▸ ,trail:·,extends:❯,precedes:❮,space:·"
 
 require("pack")
+require("config.treesitter") -- before VimEnter, to catch the first file
 require("config")
 require("keybinds")
 require("lsp")
