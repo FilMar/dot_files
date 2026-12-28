@@ -39,6 +39,9 @@ vim.opt.undodir = os.getenv("HOME") .. "/.config/nvim/.undodir"
 vim.opt.list = true
 vim.opt.listchars = "tab:▸ ,trail:·,extends:❯,precedes:❮,space:·"
 
+-- rlisp: filetype, parser and queries, straight from the project
+vim.opt.runtimepath:prepend(vim.env.HOME .. "/git_projects/personal/rmacs/tree-sitter-rlisp/nvim")
+
 require("pack")
 require("config.treesitter") -- before VimEnter, to catch the first file
 require("config")
