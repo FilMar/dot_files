@@ -154,7 +154,7 @@ blur {
 }
 
 binds {
-    Alt+Return hotkey-overlay-title="Open a Terminal: ghostty" { spawn "ghostty"; }
+    Alt+Return hotkey-overlay-title="Open a Terminal: foot" { spawn "foot"; }
 
     // Noctalia core binds
     //Mod+Space { spawn-sh "noctalia msg panel-toggle launcher"; }
